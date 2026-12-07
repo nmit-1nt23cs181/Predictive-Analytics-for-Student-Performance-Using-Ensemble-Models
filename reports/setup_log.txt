@@ -1,0 +1,148 @@
+
+=== Generating ILLUSTRATIVE college cutoffs ===
+Saved 115 ILLUSTRATIVE college/branch rows -> /home/claude/jee_predictor/datasets/college_cutoffs.csv
+           college_name                                    branch  closing_rank                    location college_type                                                         data_source
+    NIT Tiruchirappalli          Computer Science and Engineering          2800 Tiruchirappalli, Tamil Nadu          NIT Illustrative - not official (replace with verified JoSAA/CSAB data)
+NIT Karnataka Surathkal          Computer Science and Engineering          3300        Surathkal, Karnataka          NIT Illustrative - not official (replace with verified JoSAA/CSAB data)
+           NIT Warangal          Computer Science and Engineering          3600         Warangal, Telangana          NIT Illustrative - not official (replace with verified JoSAA/CSAB data)
+    NIT Tiruchirappalli Electronics and Communication Engineering          4760 Tiruchirappalli, Tamil Nadu          NIT Illustrative - not official (replace with verified JoSAA/CSAB data)
+            NIT Calicut          Computer Science and Engineering          5200           Kozhikode, Kerala          NIT Illustrative - not official (replace with verified JoSAA/CSAB data)
+
+=== Generating SYNTHETIC student dataset ===
+Saved 10000 SYNTHETIC records -> /home/claude/jee_predictor/datasets/student_performance_dataset.csv
+Validation: OK (no missing values, no duplicates, totals correct, monotone marks/percentile/rank)
+       physics_marks  chemistry_marks  mathematics_marks  total_marks  expected_percentile  expected_rank
+count       10000.00         10000.00           10000.00     10000.00             10000.00       10000.00
+mean           37.55            44.42              39.32       121.29                84.41      187131.09
+std            21.73            21.85              21.74        61.53                20.36      244268.23
+min             0.00             0.00               0.00         0.00                 0.00           1.00
+25%            21.00            28.00              23.00        73.00                77.65       15442.00
+50%            36.00            43.00              38.00       116.00                93.69       75766.00
+75%            53.00            60.00              55.00       165.00                98.71      268243.50
+max           100.00           100.00             100.00       300.00               100.00     1200000.00
+
+Expected-college distribution (top 8):
+expected_college
+No match in the illustrative cutoff list                           3416
+NIT Tiruchirappalli - Computer Science and Engineering             1011
+NIT Agartala - Mechanical Engineering                               483
+NIT Agartala - Civil Engineering                                    425
+IIEST Shibpur - Civil Engineering                                   282
+NIT Hamirpur - Civil Engineering                                    246
+IIEST Shibpur - Mechanical Engineering                              163
+NIT Tiruchirappalli - Electronics and Communication Engineering     155
+
+=== Generating original question bank ===
+Saved 300 questions -> /home/claude/jee_predictor/datasets/jee_main_question_bank.json
+              and /home/claude/jee_predictor/datasets/jee_main_question_bank.csv
+
+Physics: 100 questions | difficulty {'medium': 53, 'easy': 33, 'hard': 14} | types {'MCQ': 81, 'NUMERICAL': 19}
+   Kinematics                         8  topics: ['Free Fall', 'Projectile Motion', 'Relative Motion', 'Uniformly Accelerated Motion', 'Vertical Motion under Gravity']
+   Laws of Motion                     8  topics: ['Apparent Weight', 'Atwood Machine', 'Connected Bodies', 'Friction on Incline']
+   Work, Energy and Power             7  topics: ['Collisions', 'Conservation of Energy', 'Power', 'Spring Energy', 'Work done by a Force']
+   Rotational Motion                  7  topics: ['Angular Momentum Conservation', 'Moment of Inertia', 'Rolling Motion', 'Rolling on an Incline', 'Torque and Angular Acceleration']
+   Gravitation                        7  topics: ['Escape Velocity', "Kepler's Laws", 'Satellites', 'Variation of g']
+   Thermodynamics                     7  topics: ['Adiabatic Process', 'Calorimetry', 'Carnot Engine', 'First Law of Thermodynamics', 'Work in Thermodynamic Processes']
+   Oscillations and Waves             7  topics: ['Beats', 'Organ Pipes', 'SHM Kinematics', 'Simple Pendulum', 'Spring-Mass SHM', 'Waves on a String']
+   Electrostatics                     7  topics: ['Capacitor Combinations', "Coulomb's Law", 'Dielectrics', 'Electric Potential', 'Energy in a Capacitor']
+   Current Electricity                7  topics: ['Electric Power', 'Internal Resistance', 'Resistivity', 'Resistor Networks']
+   Magnetism                          7  topics: ['Biot-Savart Law', 'Force between Parallel Currents', 'Force on a Moving Charge', 'Motion in Magnetic Field', 'Solenoid']
+   Electromagnetic Induction          7  topics: ["Faraday's Law", 'Motional EMF', 'Self Inductance', 'Transformer']
+   Ray Optics                         7  topics: ['Lens Formula', 'Lens Power', 'Mirror Formula', 'Total Internal Reflection']
+   Wave Optics                        7  topics: ["Brewster's Law", 'Diffraction', 'Polarisation', "Young's Double Slit"]
+   Modern Physics                     7  topics: ['Bohr Model', 'Photoelectric Effect', 'Radioactive Decay', 'de Broglie Wavelength']
+
+Chemistry: 100 questions | difficulty {'easy': 31, 'medium': 58, 'hard': 11} | types {'MCQ': 86, 'NUMERICAL': 14}
+   Atomic Structure                   8  topics: ['Bohr Model', 'Electronic Configuration', 'Energy Levels', 'Nodes', 'Quantum Numbers']
+   Chemical Bonding                   8  topics: ['Hybridisation', 'Molecular Orbital Theory', 'Sigma and Pi Bonds', 'VSEPR Theory']
+   Thermodynamics                     7  topics: ['Enthalpy and Internal Energy', 'Gibbs Energy', "Hess's Law", 'Reversible Work']
+   Chemical Equilibrium               7  topics: ['Degree of Dissociation', 'Equilibrium Constant', "Le Chatelier's Principle"]
+   Ionic Equilibrium                  7  topics: ['Buffer Solutions', 'Solubility Product', 'Weak Acids', 'pH of Strong Bases']
+   Electrochemistry                   7  topics: ['Cell Potential', "Faraday's Laws", 'Gibbs Energy and EMF', 'Nernst Equation']
+   Chemical Kinetics                  7  topics: ['First Order Kinetics', 'Half-life', 'Order of Reaction', 'Rate Constant']
+   Solutions                          7  topics: ['Colligative Properties', 'Concentration Terms', 'Osmotic Pressure', "Raoult's Law"]
+   Coordination Compounds             7  topics: ['Coordination Number', 'Crystal Field Theory', 'Magnetic Properties', 'Oxidation State']
+   Periodic Table                     7  topics: ['Electronegativity', 'Ionic Radii', 'Ionisation Enthalpy', 'Periodic Classification']
+   Chemical Reactions                 7  topics: ['Equivalent Concept', 'Limiting Reagent', 'Oxidation Number', 'Stoichiometry']
+   Hydrocarbons                       7  topics: ['Addition Reactions', 'Degree of Unsaturation', 'Hydrogenation', 'Isomerism in Alkanes', 'Ozonolysis']
+   Organic Chemistry                  7  topics: ['Carbocation Stability', 'Nomenclature', 'Qualitative Analysis', 'Stereoisomerism']
+   Biomolecules                       7  topics: ['Carbohydrates', 'Nucleic Acids', 'Proteins', 'Vitamins']
+
+Mathematics: 100 questions | difficulty {'easy': 39, 'medium': 48, 'hard': 13} | types {'NUMERICAL': 14, 'MCQ': 86}
+   Sets and Relations                 6  topics: ['Functions', 'Set Operations', 'Subsets', 'Types of Relations']
+   Complex Numbers                    6  topics: ['Cube Roots of Unity', 'De Moivre / Powers', 'Division of Complex Numbers', 'Modulus', 'Powers of i']
+   Quadratic Equations                6  topics: ['Discriminant', 'Nature of Roots', 'Roots and Coefficients']
+   Sequences and Series               6  topics: ['AM-GM Inequality', 'Arithmetic Progression', 'Geometric Progression', 'Means', 'Sum of Series']
+   Matrices and Determinants          6  topics: ['Adjoint', 'Determinants', 'Matrix Multiplication', 'Singular Matrices']
+   Permutations and Combinations      5  topics: ['Arrangements with Repetition', 'Circular Permutations', 'Combinations', 'Geometrical Counting', 'Numbers from Digits']
+   Binomial Theorem                   5  topics: ['Binomial Applications', 'Binomial Coefficients', 'General Term', 'Greatest Coefficient', 'Sum of Coefficients']
+   Probability                        5  topics: ['Addition Theorem', "Bayes' Theorem", 'Binomial Distribution', 'Classical Probability', 'Without Replacement']
+   Limits and Continuity              5  topics: ['Exponential Limits', 'Limits at Infinity', 'Limits of Algebraic Functions', 'Standard Limits']
+   Differentiation                    5  topics: ['Chain Rule', 'Derivatives of Polynomials', 'Maxima and Minima', 'Mean Value Theorem', 'Tangents']
+   Integration                        5  topics: ['Area under Curves', 'Definite Integrals', 'Evaluation of Integrals', 'Standard Integrals', 'Wallis Integrals']
+   Differential Equations             5  topics: ['Linear Equations', 'Order and Degree', 'Variable Separable']
+   Coordinate Geometry                5  topics: ['Area of Triangle', 'Centroid', 'Collinearity', 'Distance Formula', 'Section Formula']
+   Straight Lines                     5  topics: ['Angle between Lines', 'Distance of a Point from a Line', 'Intercept Form', 'Parallel Lines']
+   Circles                            5  topics: ['Chords', 'Common Tangents', 'Equation of a Circle', 'Tangents to Circles']
+   Conic Sections                     5  topics: ['Ellipse', 'Hyperbola', 'Parabola']
+   Vectors                            5  topics: ['Cross Product', 'Dot Product', 'Perpendicular Vectors', 'Projection', 'Scalar Triple Product']
+   Three-Dimensional Geometry         5  topics: ['Angle between Planes', 'Direction Cosines', 'Distance from a Plane', 'Distance in 3D', 'Planes']
+   Trigonometry                       5  topics: ['Heights and Distances', 'Inverse Trigonometric Functions', 'Maximum and Minimum', 'Trigonometric Equations', 'Trigonometric Identities']
+
+=== Validating all datasets ===
+[students] 10000 rows -> OK
+[colleges] 115 rows -> OK
+[students] college/rank consistency on 500 samples -> OK
+[questions] 300 questions -> OK
+
+ALL DATASETS VALID
+
+=== Training ensemble models ===
+  total_marks          RandomForest      MAE=1.2191 RMSE=2.0012 R2=0.99896 (0.5s)
+  total_marks          XGBoost           MAE=1.2072 RMSE=1.5879 R2=0.99934 (0.1s)
+  total_marks          GradientBoosting  MAE=1.5036 RMSE=1.9177 R2=0.99904 (0.5s)
+  total_marks          Voting            MAE=1.0008 RMSE=1.3927 R2=0.99949 (1.1s)
+  total_marks          Stacking          MAE=1.0236 RMSE=1.3730 R2=0.99951 (3.3s)
+  expected_percentile  RandomForest      MAE=0.6031 RMSE=1.2770 R2=0.99599 (0.5s)
+  expected_percentile  XGBoost           MAE=0.4811 RMSE=0.8282 R2=0.99831 (0.1s)
+  expected_percentile  GradientBoosting  MAE=0.6976 RMSE=1.1221 R2=0.99690 (0.5s)
+  expected_percentile  Voting            MAE=0.5120 RMSE=0.9249 R2=0.99790 (1.1s)
+  expected_percentile  Stacking          MAE=0.4806 RMSE=0.8297 R2=0.99831 (3.5s)
+  expected_rank        RandomForest      MAE=0.0544 RMSE=0.0938 R2=0.99806 (0.5s)
+  expected_rank        XGBoost           MAE=0.0512 RMSE=0.0735 R2=0.99881 (0.1s)
+  expected_rank        GradientBoosting  MAE=0.0580 RMSE=0.0782 R2=0.99865 (0.5s)
+  expected_rank        Voting            MAE=0.0453 RMSE=0.0672 R2=0.99900 (1.1s)
+  expected_rank        Stacking          MAE=0.0464 RMSE=0.0668 R2=0.99901 (3.4s)
+Best model per target: {'total_marks': 'Stacking', 'expected_percentile': 'XGBoost', 'expected_rank': 'Stacking'}
+
+=== Evaluating / comparing models ===
+
+=== total_marks (best by RMSE: Stacking) ===
+           model    MAE   RMSE     R2  MAE_rank_scale
+    RandomForest 1.2191 2.0012 0.9990             NaN
+         XGBoost 1.2072 1.5879 0.9993             NaN
+GradientBoosting 1.5036 1.9177 0.9990             NaN
+          Voting 1.0008 1.3927 0.9995             NaN
+        Stacking 1.0236 1.3730 0.9995             NaN
+
+=== expected_percentile (best by RMSE: XGBoost) ===
+           model    MAE   RMSE     R2  MAE_rank_scale
+    RandomForest 0.6031 1.2770 0.9960             NaN
+         XGBoost 0.4811 0.8282 0.9983             NaN
+GradientBoosting 0.6976 1.1221 0.9969             NaN
+          Voting 0.5120 0.9249 0.9979             NaN
+        Stacking 0.4806 0.8297 0.9983             NaN
+
+=== expected_rank (best by RMSE: Stacking) ===
+           model    MAE   RMSE     R2  MAE_rank_scale
+    RandomForest 0.0544 0.0938 0.9981       6560.5230
+         XGBoost 0.0512 0.0735 0.9988       6204.1162
+GradientBoosting 0.0580 0.0782 0.9986       7066.8234
+          Voting 0.0453 0.0672 0.9990       5391.5297
+        Stacking 0.0464 0.0668 0.9990       5538.8468
+
+Saved /home/claude/jee_predictor/reports/model_comparison.csv
+These predictions are generated using synthetic training data and are for academic demonstration purposes only.
+(Metrics are on synthetic data; they do not reflect real-world JEE accuracy.)
+
+Setup complete. Start the app with:  python run.py   (then open http://127.0.0.1:8000)

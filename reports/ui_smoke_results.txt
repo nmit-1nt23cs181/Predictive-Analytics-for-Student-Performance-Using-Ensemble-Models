@@ -1,0 +1,9 @@
+registered + dashboard OK
+prediction OK
+exam started, timer 2:59:59
+palette after refresh: ['pq answered cur', 'pq marked ', 'pq not_visited ']
+submitted + result OK
+PDF download OK
+dream analysis OK
+history + logout OK
+console errors: none

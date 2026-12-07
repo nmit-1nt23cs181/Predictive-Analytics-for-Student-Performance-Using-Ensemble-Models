@@ -1,0 +1,153 @@
+{
+  "features": [
+    "physics_marks",
+    "chemistry_marks",
+    "mathematics_marks"
+  ],
+  "targets": {
+    "total_marks": "total_marks",
+    "expected_percentile": "expected_percentile",
+    "expected_rank": "log_rank"
+  },
+  "best_model": {
+    "total_marks": "Stacking",
+    "expected_percentile": "XGBoost",
+    "expected_rank": "Stacking"
+  },
+  "n_train": 8000,
+  "n_test": 2000,
+  "data_type": "SYNTHETIC",
+  "results": [
+    {
+      "MAE": 1.2190916523579942,
+      "RMSE": 2.00117163616284,
+      "R2": 0.9989566614272904,
+      "target": "total_marks",
+      "model": "RandomForest",
+      "train_seconds": 0.5
+    },
+    {
+      "MAE": 1.2071953279972076,
+      "RMSE": 1.587872483236866,
+      "R2": 0.9993431172885715,
+      "target": "total_marks",
+      "model": "XGBoost",
+      "train_seconds": 0.1
+    },
+    {
+      "MAE": 1.503621496020967,
+      "RMSE": 1.917684041724086,
+      "R2": 0.9990419003208548,
+      "target": "total_marks",
+      "model": "GradientBoosting",
+      "train_seconds": 0.6
+    },
+    {
+      "MAE": 1.0007538626388126,
+      "RMSE": 1.3926788539535209,
+      "R2": 0.9994946892364742,
+      "target": "total_marks",
+      "model": "Voting",
+      "train_seconds": 1.1
+    },
+    {
+      "MAE": 1.023634727675234,
+      "RMSE": 1.3730452152587325,
+      "R2": 0.9995088362976066,
+      "target": "total_marks",
+      "model": "Stacking",
+      "train_seconds": 3.3
+    },
+    {
+      "MAE": 0.6031344780240308,
+      "RMSE": 1.27703617085474,
+      "R2": 0.9959909865570731,
+      "target": "expected_percentile",
+      "model": "RandomForest",
+      "train_seconds": 0.5
+    },
+    {
+      "MAE": 0.4810986427059174,
+      "RMSE": 0.8282150378585191,
+      "R2": 0.9983137679521313,
+      "target": "expected_percentile",
+      "model": "XGBoost",
+      "train_seconds": 0.1
+    },
+    {
+      "MAE": 0.6975721609170141,
+      "RMSE": 1.1221485146762484,
+      "R2": 0.9969044929776714,
+      "target": "expected_percentile",
+      "model": "GradientBoosting",
+      "train_seconds": 0.5
+    },
+    {
+      "MAE": 0.5120390313619255,
+      "RMSE": 0.9249029085014597,
+      "R2": 0.9978970768305083,
+      "target": "expected_percentile",
+      "model": "Voting",
+      "train_seconds": 1.1
+    },
+    {
+      "MAE": 0.4806300160469366,
+      "RMSE": 0.8297192025501203,
+      "R2": 0.9983076374816375,
+      "target": "expected_percentile",
+      "model": "Stacking",
+      "train_seconds": 3.7
+    },
+    {
+      "MAE": 0.054368513217149896,
+      "RMSE": 0.09382115918763198,
+      "R2": 0.9980561297942253,
+      "MAE_rank_scale": 6560.523044038942,
+      "RMSE_rank_scale": 14170.996569167717,
+      "target": "expected_rank",
+      "model": "RandomForest",
+      "train_seconds": 0.5
+    },
+    {
+      "MAE": 0.051208097764567896,
+      "RMSE": 0.07350203857361318,
+      "R2": 0.9988069340722319,
+      "MAE_rank_scale": 6204.116182016373,
+      "RMSE_rank_scale": 11409.252533153385,
+      "target": "expected_rank",
+      "model": "XGBoost",
+      "train_seconds": 0.1
+    },
+    {
+      "MAE": 0.057974268545825484,
+      "RMSE": 0.07824982267292754,
+      "R2": 0.9986478265683884,
+      "MAE_rank_scale": 7066.823359803726,
+      "RMSE_rank_scale": 12473.383336345722,
+      "target": "expected_rank",
+      "model": "GradientBoosting",
+      "train_seconds": 0.5
+    },
+    {
+      "MAE": 0.04530146895961949,
+      "RMSE": 0.06723050867654848,
+      "R2": 0.9990018438919075,
+      "MAE_rank_scale": 5391.529715526142,
+      "RMSE_rank_scale": 10154.539263245668,
+      "target": "expected_rank",
+      "model": "Voting",
+      "train_seconds": 1.1
+    },
+    {
+      "MAE": 0.04643513377849901,
+      "RMSE": 0.06683767988980384,
+      "R2": 0.9990134742937821,
+      "MAE_rank_scale": 5538.846755877555,
+      "RMSE_rank_scale": 10186.606471371806,
+      "target": "expected_rank",
+      "model": "Stacking",
+      "train_seconds": 3.5
+    }
+  ],
+  "disclaimer": "Metrics are measured on synthetic data and do NOT represent real-world JEE Main prediction accuracy."
+}
